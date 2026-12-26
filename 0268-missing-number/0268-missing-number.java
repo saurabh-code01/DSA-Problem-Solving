@@ -1,19 +1,17 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int n=nums.length;
-        int num=0;
-        HashSet<Integer> set=new HashSet<>();
-        for(int i=0;i<n;i++){
-            set.add(nums[i]);
+        Arrays.sort(nums);
+        Set<Integer> set=new HashSet<>();
+        for(int num:nums){
+            set.add(num);
         }
-
-        for(int i=0;i<=n;i++){
+        int ans=0;
+        for(int i=0;i<=nums.length;i++){
             if(!set.contains(i)){
-                num=i;
-
+                ans=i;
             }
         }
-        return num;
         
+        return ans;
     }
 }
