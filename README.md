@@ -81,6 +81,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0072-edit-distance) |
 | [0095-unique-binary-search-trees-ii](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0096-unique-binary-search-trees) |
@@ -192,6 +193,7 @@
 | [0031-next-permutation](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0078-subsets) |
@@ -517,6 +519,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
