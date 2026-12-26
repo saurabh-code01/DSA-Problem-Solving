@@ -232,6 +232,7 @@
 | [0705-design-hashset](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0706-design-hashmap) |
 | [0740-delete-and-earn](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0740-delete-and-earn) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0819-most-common-word](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0819-most-common-word) |
 | [0846-hand-of-straights](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0846-hand-of-straights) |
 | [0911-online-election](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0911-online-election) |
@@ -269,6 +270,7 @@
 | [0522-longest-uncommon-subsequence-ii](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0645-set-mismatch](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0645-set-mismatch) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0846-hand-of-straights](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0846-hand-of-straights) |
 | [0954-array-of-doubled-pairs](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0954-array-of-doubled-pairs) |
 | [1122-relative-sort-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1122-relative-sort-array) |
