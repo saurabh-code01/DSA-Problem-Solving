@@ -250,6 +250,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Sorting
 |  |
