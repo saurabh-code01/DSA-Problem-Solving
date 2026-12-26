@@ -1,16 +1,16 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        if(nums.length==0){
-            return 0;
+        Arrays.sort(nums);
+        Map<Integer,Integer> map=new TreeMap<>();
+        for(int i=0;i<nums.length;i++){
+            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
         }
-        int i=0;
-        for(int j=1;j<nums.length;j++){
-            if(nums[i]!=nums[j]){
-                i++;
-                nums[i]=nums[j];
-            }
+        int idx=0;
+        for( int key:map.keySet()){
+            nums[idx]=key;
+            idx++;
         }
-        return i+1;
+        return map.size();
         
     }
 }
