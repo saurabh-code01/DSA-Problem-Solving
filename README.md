@@ -226,6 +226,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0457-circular-array-loop](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0457-circular-array-loop) |
 | [0475-heaters](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0475-heaters) |
+| [0485-max-consecutive-ones](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0485-max-consecutive-ones) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0523-continuous-subarray-sum](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0525-contiguous-array) |
