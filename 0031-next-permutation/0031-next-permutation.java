@@ -1,45 +1,49 @@
 class Solution {
     public void nextPermutation(int[] nums) {
-        //searching pivot element
-        int pivot=-1;
-        for(int i=nums.length-2;i>=0;i--){
-            if(nums[i]<nums[i+1]){
-                pivot=i;
+        int n=nums.length;
+        int pivot=-1,pidx=-1;
+        for(int i=n-1;i>0;i--){        
+        //step 1 finding pivot
+            if(nums[i]>nums[i-1]){
+                pivot=nums[i-1];
+                pidx=i-1;
                 break;
-            }else{
-                pivot=-1;
             }
         }
-        // if array is in decending order 
+
         if(pivot==-1){
-            int lp=0,rp=nums.length-1;
-            while(lp<rp){
-                int swap=nums[lp];
-                nums[lp]=nums[rp];
-                nums[rp]=swap;
-                lp++;
-                rp--;
-            }
+            Arrays.sort(nums);
             return ;
         }
-        //finding rightmost element just greater then pivot element
-        for(int i=nums.length-1;i>pivot;i--){
-            if(nums[i]>nums[pivot]){
-                int swp=nums[pivot];
-                nums[pivot]=nums[i];
-                nums[i]=swp;
+
+        //step 2 find just greater 
+        int rightm=0;
+        int rightmidx=0;
+        for(int i=n-1;i>pidx;i--){
+            if(nums[i]>pivot){
+                rightm=nums[i];
+                rightmidx=i;
                 break;
             }
         }
-        //reversing array from nums[pivot+1]to nums[n-1]
-        int lp=pivot +1,rp=nums.length-1;
-        while(lp<rp){
-            int swap=nums[lp];
-            nums[lp]=nums[rp];
-            nums[rp]=swap;
-            lp++;
-            rp--;
+
+        // step 3 swapping 
+        nums[pidx]=rightm;
+        nums[rightmidx]=pivot;
+
+        // step 4 reverse the elements after pidx
+        int left=pidx+1;
+        int right=n-1;
+        int swap=0;
+        while(left<right){
+            swap=nums[left];
+            nums[left]=nums[right];
+            nums[right]=swap;
+            left++;
+            right--;
         }
-        
+
+        return;
+
     }
 }
