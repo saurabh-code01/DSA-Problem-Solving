@@ -1,28 +1,28 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        if(nums.length<1){
+        if(nums.length==0){
             return 0;
         }
-        int count=1,len=Integer.MIN_VALUE;
-        Arrays.sort(nums);
-        int i=nums.length-1;
-        while(i>0){
-            if(nums[i]==nums[i-1]+1){
-                count++;
-            }
-            if(nums[i]>nums[i-1] +1  && count>1){
-                len=Math.max(len,count);
-                count=1;  
-            }
-            i--;
-            
+        Set<Integer> set=new HashSet<>();
+        for(int num:nums){
+            set.add(num);
         }
-        len =Math.max(len,count);
-
+        int start=0;
+        int count=1,max=1;
+        for(int key:set){
+            if(!set.contains(key-1)){
+                start=key+1;
+                while(set.contains(start)){
+                    count++;
+                    start++;
+                }
+                max=Math.max(max,count);
+                count=1;
+                
+            }
+        }
         
-
-        return len;
-
+        return max;
         
     }
 }
