@@ -1,28 +1,40 @@
 class Solution {
     public int findPeakElement(int[] nums) {
-        int n=nums.length-1;
-        if(n==0){
-            return n;
-        }
-        if(nums[0]>nums[1]){
+        if(nums.length==1){
             return 0;
         }
-        if(nums[n]>nums[n-1]){
-            return n;
+        int idx=0,st=0,ed=nums.length-1;
+        if(nums[st]>nums[st+1]){  //boundary case 
+            return st;
         }
-
-        for(int i=1;i<n;i++){
-            int mid=i;
-            int si=mid-1;
-            int ei=mid+1;
-
-            if(nums[mid]>nums[si] && nums[mid]>nums[ei]){
+        if(nums[ed]>nums[ed-1]){   // boundary case
+            return ed;
+        }
+        while(st<=ed){
+            int mid=st+(ed-st)/2;
+            // boundary cases
+            if(mid==0 && nums[mid]>nums[mid+1]){
                 return mid;
-                
+            }
+            if(mid==nums.length-1 && nums[mid]>nums[mid-1]){
+                return mid;
+            }
+            if(0<mid && mid<nums.length-1){
+                if(nums[mid]>nums[mid-1] && nums[mid]>nums[mid+1]){
+                    idx=mid;
+                    break;
+                }    
+            }
+
+            // go the side where greater than mid exists 
+            if(nums[mid]<nums[mid+1]){
+                // go right
+                st=mid+1;
+            }else{
+                ed=mid-1;
             }
         }
-
-        return -1;
+        return idx;
         
     }
 }
