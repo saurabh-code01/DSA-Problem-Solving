@@ -216,6 +216,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0139-word-break) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0198-house-robber) |
@@ -310,6 +311,7 @@
 | [0035-search-insert-position](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0268-missing-number) |
