@@ -257,6 +257,7 @@
 | [0747-largest-number-at-least-twice-of-others](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0819-most-common-word](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0819-most-common-word) |
 | [0846-hand-of-straights](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0846-hand-of-straights) |
+| [0875-koko-eating-bananas](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0875-koko-eating-bananas) |
 | [0911-online-election](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0954-array-of-doubled-pairs](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0954-array-of-doubled-pairs) |
@@ -324,6 +325,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0875-koko-eating-bananas) |
 | [0911-online-election](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/0911-online-election) |
 | [1027-longest-arithmetic-subsequence](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1027-longest-arithmetic-subsequence) |
 | [1146-snapshot-array](https://github.com/saurabh-code01/DSA-Problem-Solving/tree/master/1146-snapshot-array) |
